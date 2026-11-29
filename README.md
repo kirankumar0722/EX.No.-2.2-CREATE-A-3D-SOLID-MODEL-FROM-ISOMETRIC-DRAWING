@@ -106,7 +106,12 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 Output:
 
+<img width="1920" height="1028" alt="Screenshot 2026-11-29 190134" src="https://github.com/user-attachments/assets/0103a6d5-7511-4b22-a8ce-b0247981c2fc" />
+
 ## RESULT: 
+
+<img width="1920" height="1028" alt="Screenshot 2026-11-29 185330" src="https://github.com/user-attachments/assets/a2f6b075-f2d3-4b95-985b-d72add55a320" />
+
 Thus, the 3D model is created from given isometric drawing.
 
 
